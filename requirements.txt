@@ -1,0 +1,4 @@
+requests
+cryptography
+google-genai
+edge-tts
